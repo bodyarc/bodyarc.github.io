@@ -25,7 +25,23 @@
     </style>
   <meta name="theme-color" content="#090A0E">
 <meta name="description" content="AI 拍照识别食物热量、碳循环饮食计划与训练记录">
-<link rel="icon" href="/favicon.ico"/><link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/favicon.ico"/><style id="bodyarc-viewport">
+    :root { color-scheme: dark; }
+    html, body { margin: 0; width: 100%; background: #090A0E; overflow: hidden; overscroll-behavior: none; }
+    #root { position: fixed; inset: 0; height: 100%; height: 100dvh; background: #090A0E; }
+    #arc-top { height: env(safe-area-inset-top, 0px); }
+    #arc-bottom { height: env(safe-area-inset-bottom, 0px); }
+    @supports (-webkit-touch-callout: none) {
+      @media (display-mode: standalone) {
+        #root { height: auto; }
+      }
+      @media (display-mode: standalone) and (orientation: portrait) and (max-aspect-ratio: 1/2) {
+        #arc-top { min-height: 54px; }
+        #arc-bottom { min-height: 24px; }
+      }
+    }
+  </style>
+<link rel="manifest" href="/manifest.webmanifest">
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
@@ -39,6 +55,6 @@
     <noscript> You need to enable JavaScript to run this app. </noscript>
     <!-- The root element for your Expo app. -->
     <div id="root"></div>
-  <script src="/_expo/static/js/web/__expo-metro-runtime-a75cbb0a3bb0b930e7b6db73a09a7b53.js" defer></script><script src="/_expo/static/js/web/__common-eb096b7f07f42ea7a07cb21d86073020.js" defer></script><script src="/_expo/static/js/web/entry-85e5db1400eac0d9ef778e5255b95e89.js" defer></script>
+  <script src="/_expo/static/js/web/__expo-metro-runtime-a75cbb0a3bb0b930e7b6db73a09a7b53.js" defer></script><script src="/_expo/static/js/web/__common-285925f24163ff05690da109a8533813.js" defer></script><script src="/_expo/static/js/web/entry-67e5157c487fd32f5eedb41d2e29c1eb.js" defer></script>
 </body>
 </html>
